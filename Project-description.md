@@ -9,7 +9,3 @@ For the application’s state management the BLoC pattern will be used. BLoC sta
 * rely on exclusive use of Streams for both input (Sink) and output (stream),
 * remain platform independent,
 * remain environment independent.
-
-Basic designs of each page were built with Figma. Here is link to the main design file of the project: https://www.figma.com/file/SNV97aqV8h10CFNzmFmvP6/Lohfinder?node-id=0%3A1
-
-Currently supported platform is Web. Possibly supported platform in future are Android and iOS.
