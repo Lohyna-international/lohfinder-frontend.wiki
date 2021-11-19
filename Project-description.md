@@ -9,6 +9,6 @@ For the application’s state management the BLoC pattern will be used. BLoC sta
 * rely on exclusive use of Streams for both input (Sink) and output (stream);
 * remain platform independent;
 * remain environment independent.
-
+![](https://www.didierboelens.com/images/blog/streams_bloc.png)
 
 Code will be written using SOLID principles.
