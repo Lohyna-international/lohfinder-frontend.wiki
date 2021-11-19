@@ -14,5 +14,4 @@ BLoC pattern scheme:
 
 ![](https://www.didierboelens.com/images/blog/streams_bloc.png)
 
-
 Code will be written using SOLID principles.
