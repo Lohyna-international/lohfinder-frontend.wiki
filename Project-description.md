@@ -11,6 +11,7 @@ For the application’s state management the BLoC pattern will be used. BLoC sta
 * remain environment independent.
 
 BLoC pattern scheme:
+
 ![](https://www.didierboelens.com/images/blog/streams_bloc.png)
 
 Code will be written using SOLID principles.
